@@ -18,18 +18,18 @@
 
 ---
 
-## whoami
+## About
 
 I'm **Manoj M**, a Computer Science student specializing in **Artificial Intelligence and Machine Learning**. I enjoy building practical software at the intersection of AI, backend engineering, and product development.
 
 I like taking ideas beyond demos: designing APIs, integrating models, building reliable data flows, and creating interfaces that people can actually use.
 
-- 🔭 **Focused on:** AI engineering, LLM applications, agentic systems, and backend development
-- 🧠 **Exploring:** RAG, vector search, persistent memory, and reliable AI workflows
-- 🛠️ **Building style:** Learn by building, testing, documenting, and iterating
-- 🎯 **Goal:** Become an engineer who can take an AI product from idea to deployment
+- **Focus:** AI engineering, LLM applications, agentic systems, and backend development
+- **Exploring:** RAG, vector search, persistent memory, and reliable AI workflows
+- **Approach:** Learn by building, testing, documenting, and iterating
+- **Goal:** Become an engineer who can take an AI product from idea to deployment
 
-## ⚡ Featured work
+## Featured work
 
 | Project | What I'm building |
 |:--|:--|
@@ -39,7 +39,7 @@ I like taking ideas beyond demos: designing APIs, integrating models, building r
 | [**Trader-Swing**](https://github.com/manojmdev/trading) | A local-first environment for structured US equities research and paper-trading workflows. |
 | [**Agri-Scan**](https://github.com/manojmdev/Plant_disease__detection) | A TensorFlow CNN app that classifies nine tomato leaf health and disease categories. |
 
-## 🧰 Tech toolbox
+## Tech stack
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -64,7 +64,7 @@ I like taking ideas beyond demos: designing APIs, integrating models, building r
 | **AI / ML** | LLM applications, RAG, embeddings, TensorFlow |
 | **Developer tools** | Git, GitHub, Docker, VS Code |
 
-## 📊 GitHub activity
+## GitHub activity
 
 <div align="center">
   <a href="https://github.com/manojmdev?tab=repositories">
@@ -72,9 +72,9 @@ I like taking ideas beyond demos: designing APIs, integrating models, building r
   </a>
 </div>
 
-My contribution history is available in GitHub's native contribution calendar on this profile. I prefer keeping this section simple rather than relying on third-party statistic cards that can fail to load or display inconsistently across themes.
+My contribution history is available in GitHub's native contribution calendar on this profile.
 
-## 🤝 Let's connect
+## Contact
 
 <div align="center">
   <a href="https://github.com/manojmdev">
