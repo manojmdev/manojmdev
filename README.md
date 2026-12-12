@@ -1,90 +1,161 @@
-<!-- Profile README for github.com/manojmdev -->
+<!-- github.com/manojmdev | profile -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0F172A,50:164E63,100:7C3AED&text=MANOJ%20M&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=AI%20Engineer%20in%20the%20Making%20%7C%20Builder%20%7C%20Problem%20Solver&descAlignY=60&descSize=16" width="100%" alt="Manoj M profile banner" />
-</div>
-
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+practical+AI-powered+products;Exploring+LLMs%2C+RAG+%26+Agentic+Systems;Python+%7C+FastAPI+%7C+React+%7C+PostgreSQL;Turning+ideas+into+working+software" alt="Animated typing introduction" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:080B16,45:102A43,100:3B1D5A&text=MANOJ%20M&fontColor=EAF2FF&fontSize=58&fontAlignY=42&desc=ENGINEERING%20INTELLIGENCE%20INTO%20SOFTWARE&descAlignY=70&descSize=14&animation=fadeIn" width="100%" alt="Manoj M — AI engineering and software development" />
   <br/>
-  <a href="https://github.com/manojmdev">
-    <img src="https://img.shields.io/badge/GitHub-manojmdev-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-AI%20Engineering-0E7490?style=for-the-badge&logo=openai&logoColor=white" alt="AI Engineering" />
-  <img src="https://img.shields.io/badge/Building-Always-6D28D9?style=for-the-badge&logo=githubactions&logoColor=white" alt="Building always" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=720&lines=I+build+systems%2C+not+just+demos.;AI+%2F+LLMs+%2F+Retrieval+%2F+Agents;Python+%E2%80%A2+FastAPI+%E2%80%A2+React+%E2%80%A2+PostgreSQL" alt="Animated engineering tagline" />
 </div>
+
+<p align="center">
+  <a href="https://github.com/manojmdev"><img src="https://img.shields.io/badge/GITHUB-manojmdev-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub profile"/></a>
+  <img src="https://img.shields.io/badge/FOCUS-AI%20ENGINEERING-164E63?style=flat-square" alt="AI engineering focus"/>
+  <img src="https://img.shields.io/badge/MODE-BUILD%20%2F%20TEST%20%2F%20ITERATE-4C1D95?style=flat-square" alt="Build test iterate"/>
+</p>
 
 ---
 
-## About
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I'm **Manoj M**, a Computer Science student specializing in **Artificial Intelligence and Machine Learning**. I enjoy building practical software at the intersection of AI, backend engineering, and product development.
+### 00 / PROFILE
 
-I like taking ideas beyond demos: designing APIs, integrating models, building reliable data flows, and creating interfaces that people can actually use.
+I'm **Manoj M** — a Computer Science student focused on Artificial Intelligence and Machine Learning.
 
-- **Focus:** AI engineering, LLM applications, agentic systems, and backend development
-- **Exploring:** RAG, vector search, persistent memory, and reliable AI workflows
-- **Approach:** Learn by building, testing, documenting, and iterating
-- **Goal:** Become an engineer who can take an AI product from idea to deployment
+I enjoy working across the stack: understanding a problem, designing the backend, integrating models, and building a usable product around them.
 
-## Featured work
+**Current direction**
 
-| Project | What I'm building |
+- LLM applications and agentic systems
+- Retrieval-augmented generation and vector search
+- Persistent memory and reliable AI workflows
+- Backend architecture and product engineering
+
+</td>
+<td width="42%" valign="top">
+
+### 01 / PRINCIPLES
+
+```text
+BUILD
+  -> understand the problem
+
+DESIGN
+  -> keep the system explainable
+
+TEST
+  -> verify assumptions
+
+SHIP
+  -> learn from real usage
+```
+
+**Preferred tools**
+
+Python · FastAPI · React  
+PostgreSQL · pgvector · Docker
+
+</td>
+</tr>
+</table>
+
+## 02 / SELECTED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[MEMORA-AI](https://github.com/manojmdev/MEMORA-AI)**
+
+<sub>AGENTIC SYSTEMS · MEMORY ENGINEERING</sub>
+
+Persistent memory platform with hybrid retrieval, memory lifecycle management, and approval-controlled agent execution.
+
+</td>
+<td width="50%" valign="top">
+
+**[Legit.AI](https://github.com/manojmdev/Legit.AI)**
+
+<sub>MULTIMODAL AI · EVIDENCE ANALYSIS</sub>
+
+Claim-verification prototype that combines evidence gathering, media/document processing, and transparent heuristic risk scoring.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[StudyCopilot](https://github.com/manojmdev/StudyCopilot)**
+
+<sub>RAG · FULL-STACK DEVELOPMENT</sub>
+
+PDF study assistant with semantic retrieval, document question answering, and source-linked PDF previews.
+
+</td>
+<td width="50%" valign="top">
+
+**[Trader-Swing](https://github.com/manojmdev/trading)**
+
+<sub>PYTHON · RESEARCH TOOLING</sub>
+
+Local-first US equities research and paper-trading environment with risk controls and offline test fixtures.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Agri-Scan](https://github.com/manojmdev/Plant_disease__detection)**
+
+<sub>COMPUTER VISION · TENSORFLOW</sub>
+
+CNN-based application for classifying nine tomato leaf health and disease categories.
+
+</td>
+<td width="50%" valign="top">
+
+**MORE THAN A REPOSITORY**
+
+I value readable code, explicit limitations, reproducible setup instructions, and documenting the decisions behind a system.
+
+</td>
+</tr>
+</table>
+
+## 03 / TECHNOLOGY
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
+
+| DOMAIN | WORKING KNOWLEDGE |
 |:--|:--|
-| [**MEMORA-AI**](https://github.com/manojmdev/MEMORA-AI) | Persistent memory, hybrid retrieval, and approval-controlled agentic execution. |
-| [**Legit.AI**](https://github.com/manojmdev/Legit.AI) | A multimodal claim-verification prototype with evidence tracing and transparent risk scoring. |
-| [**StudyCopilot**](https://github.com/manojmdev/StudyCopilot) | A PDF study assistant with semantic retrieval, document Q&A, and source-linked previews. |
-| [**Trader-Swing**](https://github.com/manojmdev/trading) | A local-first environment for structured US equities research and paper-trading workflows. |
-| [**Agri-Scan**](https://github.com/manojmdev/Plant_disease__detection) | A TensorFlow CNN app that classifies nine tomato leaf health and disease categories. |
+| AI / ML | LLM applications, RAG, embeddings, TensorFlow |
+| Backend | FastAPI, Node.js, Express, REST APIs |
+| Frontend | React, Vite |
+| Data | PostgreSQL, MongoDB, pgvector |
+| Engineering | Git, Docker, testing, API integration |
 
-## Tech stack
+## 04 / FIND ME
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</div>
+<p>
+  <a href="https://github.com/manojmdev"><img src="https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub repositories"/></a>
+</p>
 
-| Area | Tools and concepts |
-|:--|:--|
-| **Languages** | Python, JavaScript |
-| **Backend & APIs** | FastAPI, Node.js, Express |
-| **Frontend** | React, Vite |
-| **Data & storage** | PostgreSQL, MongoDB, pgvector |
-| **AI / ML** | LLM applications, RAG, embeddings, TensorFlow |
-| **Developer tools** | Git, GitHub, Docker, VS Code |
-
-## GitHub activity
-
-<div align="center">
-  <a href="https://github.com/manojmdev?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20repositories-Explore%20my%20work-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories" />
-  </a>
-</div>
-
-My contribution history is available in GitHub's native contribution calendar on this profile.
-
-## Contact
-
-<div align="center">
-  <a href="https://github.com/manojmdev">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</div>
+<sub>Currently learning by building. Interested in practical AI systems, thoughtful engineering, and turning complex ideas into useful software.</sub>
 
 <div align="center">
   <br/>
-  <i>“Build things that work. Understand why they work. Keep improving.”</i>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,50:6366F1,100:A855F7" width="100%" alt="Gradient divider"/>
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0F172A,50:164E63,100:7C3AED" width="100%" alt="Decorative footer wave" />
+  <sub>DESIGNED & BUILT BY MANOJ M · KEEP BUILDING.</sub>
 </div>
