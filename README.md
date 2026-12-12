@@ -31,21 +31,6 @@ I like taking ideas beyond demos: designing APIs, integrating models, building r
 
 ## ⚡ Featured work
 
-<div align="center">
-  <a href="https://github.com/manojmdev/MEMORA-AI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manojmdev&repo=MEMORA-AI&theme=tokyonight&hide_border=true" alt="MEMORA-AI repository card" />
-  </a>
-  <a href="https://github.com/manojmdev/Legit.AI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manojmdev&repo=Legit.AI&theme=tokyonight&hide_border=true" alt="Legit.AI repository card" />
-  </a>
-  <a href="https://github.com/manojmdev/StudyCopilot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manojmdev&repo=StudyCopilot&theme=tokyonight&hide_border=true" alt="StudyCopilot repository card" />
-  </a>
-  <a href="https://github.com/manojmdev/trading">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manojmdev&repo=trading&theme=tokyonight&hide_border=true" alt="Trader-Swing repository card" />
-  </a>
-</div>
-
 | Project | What I'm building |
 |:--|:--|
 | [**MEMORA-AI**](https://github.com/manojmdev/MEMORA-AI) | Persistent memory, hybrid retrieval, and approval-controlled agentic execution. |
@@ -57,10 +42,18 @@ I like taking ideas beyond demos: designing APIs, integrating models, building r
 ## 🧰 Tech toolbox
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,react,vite,nodejs,express,fastapi,postgres,mongodb,docker,git,github,vscode&perline=7" alt="Technologies and tools" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </div>
-
-<div align="center">
 
 | Area | Tools and concepts |
 |:--|:--|
@@ -71,27 +64,21 @@ I like taking ideas beyond demos: designing APIs, integrating models, building r
 | **AI / ML** | LLM applications, RAG, embeddings, TensorFlow |
 | **Developer tools** | Git, GitHub, Docker, VS Code |
 
-</div>
-
-## 📊 GitHub at a glance
+## 📊 GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=manojmdev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manojmdev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=manojmdev&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manojmdev&theme=tokyo-night&hide_border=true&area=true" width="96%" alt="GitHub contribution activity graph" />
+  <a href="https://github.com/manojmdev?tab=repositories">
+    <img src="https://img.shields.io/badge/Public%20repositories-Explore%20my%20work-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore public repositories" />
+  </a>
 </div>
+
+My contribution history is available in GitHub's native contribution calendar on this profile. I prefer keeping this section simple rather than relying on third-party statistic cards that can fail to load or display inconsistently across themes.
 
 ## 🤝 Let's connect
 
 <div align="center">
   <a href="https://github.com/manojmdev">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
 
