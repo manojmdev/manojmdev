@@ -14,9 +14,9 @@ I enjoy taking ideas from prototype to working software — designing APIs, inte
 |---|---|
 | [MEMORA-AI](https://github.com/manojmdev/MEMORA-AI) | An AI memory and agentic execution system, exploring persistent memory, retrieval, and controlled actions. |
 | [Legit.AI](https://github.com/manojmdev/Legit.AI) | An AI-powered trust and verification project with a FastAPI backend and React frontend. |
-| [StudyCopilot](https://github.com/manojmdev/StudyCopilot) | An AI study assistant concept for working with learning materials and documents. |
+| [StudyCopilot](https://github.com/manojmdev/StudyCopilot) | A PDF-focused study assistant with semantic retrieval, document Q&A, and source previews. |
 | [Trader-Swing](https://github.com/manojmdev/trading) | A local-first research assistant for structured stock-market analysis. |
-| [Plant Disease Detection](https://github.com/manojmdev/Plant_disease__detection) | A machine-learning project for detecting plant diseases from images. |
+| [Agri-Scan](https://github.com/manojmdev/Plant_disease__detection) | A TensorFlow CNN application for classifying nine tomato leaf health and disease categories. |
 
 ## Tech I work with
 
